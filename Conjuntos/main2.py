@@ -23,4 +23,4 @@ elif media >= 5:
 else:
     print(f"✗ {aluno} foi REPROVADO!")
 
-print(aplicação)
+print(alteração)
