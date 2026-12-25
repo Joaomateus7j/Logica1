@@ -7,5 +7,5 @@ for i in range(3):
 
 print('\nAlunos cadastrados:')
 
-for aluno in alunos:
+for aluno in alun3:
     print(aluno)
